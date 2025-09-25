@@ -1,0 +1,17 @@
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo);
+  color: var(--cor-principal);
+}
+
+h1, h2, h3, h4, h5, .card-title, .navbar-brand {
+  font-family: var(--fonte-titulos);
+  font-weight: 600;
+}

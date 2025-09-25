@@ -1,0 +1,9 @@
+:root {
+  --cor-principal: #2A2A2A;
+  --cor-destaque: #00A36C;
+  --cor-acao: #FFB700;
+  --cor-fundo: #FFFFFF;
+  
+  --fonte-titulos: 'Poppins', sans-serif;
+  --fonte-corpo: 'Inter', sans-serif;
+}

@@ -1,0 +1,59 @@
+.login-page-background {
+  background-image: url('../images/garage-background.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.home-background {
+  background-image: url('../images/home-background.png');
+  background-size: cover;          
+  background-position: center center;  
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+
+.login-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: rgba(60, 60, 60, 0.9);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px solid #555;
+}
+
+footer {
+  background-color: var(--cor-principal);
+}
+
+.product-page-background {
+  background-image: url('../images/garage-background.png');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.product-info-container {
+  background-color: rgba(255, 252, 252, 0.678);
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1px solid #555;
+}
+
+.forgot-password-link {
+  font-size: 1rem;
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+  color: var(--cor-acao);
+}
+
